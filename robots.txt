@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rde-wave-count-atlas.vercel.app/sitemap.xml
